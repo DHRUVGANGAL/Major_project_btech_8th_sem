@@ -142,11 +142,11 @@ dmypy.json
 .vscode/
 .idea/
 
-# Models
-*.pkl
-*.pth
-*.h5
-*.joblib
+# # Models
+# *.pkl
+# *.pth
+# *.h5
+# *.joblib
 
-# Project specific
-outputs/
+# # Project specific
+# outputs/
